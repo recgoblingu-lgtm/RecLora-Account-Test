@@ -1,6 +1,6 @@
 # DreamRec profile sync results
 
-Last run: 2026-12-17T18:59:11.054132+00:00
+Last run: 2026-12-17T22:40:49.291882+00:00
 
 | Profile | Status | Detail |
 |---|---|---|
